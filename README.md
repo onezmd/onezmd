@@ -1,6 +1,6 @@
 # onezdtr
 
-*I build AI agents that take software apart and put it back to work.*
+
 
 <table width="100%">
   <tr>
